@@ -22,7 +22,7 @@ Near provided SDK to support:
 idea:
 - referral link, chia sẻ link để kiếm tiền
 - dùng near hoặc đồng token của mình để thưởng.
-3337_nate — Today at 3:12 PM
+
 Problems:
 -  Connect vào testnet của near
 - Tạo ra ví để trả thưởng A: 100 near
